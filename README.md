@@ -1,6 +1,7 @@
 # infra-twin
 
-Agentless, read-only infrastructure discovery and graph platform.
+Agentless, read-only digital twin of your infrastructure: a queryable graph of what you
+have, what depends on what, and what breaks if it changes.
 
 infra-twin connects to a cloud account (or Kubernetes cluster, database, or SaaS app)
 through read-only credentials, discovers the resources running there, reconciles them into
